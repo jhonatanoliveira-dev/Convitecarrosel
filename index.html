@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#174e9a"><meta name="description" content="Um convite especial para uma festa cheia de diversão!">
+<title>Convite Especial | Escola Mundial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button id="soundToggle" class="sound-btn" type="button" aria-pressed="false">♪ Som: desligado</button>
+<main>
+<section class="intro" id="intro"><div class="school-stamp">ESCOLA MUNDIAL <span>★</span></div>
+<div class="notebook" id="notebook"><div class="spiral" aria-hidden="true">◌<br>◌<br>◌<br>◌<br>◌</div><div class="notebook-inner">
+<span class="mini-label">COMUNICADO ESPECIAL</span><div class="intro-star">★</div><h1>Uma surpresa<br><em>chegando!</em></h1>
+<p>Abra seu caderno. Tem uma festa esperando por você!</p><button id="openInvite" class="btn btn-yellow">Abrir convite ✦</button><small>Turma da diversão • Escola Mundial</small></div></div>
+<div class="intro-doodles">✎　✿　★</div></section>
+<div id="partyContent" hidden>
+<header class="hero"><div class="hero-topline">✦ UM CONVITE MUITO ESPECIAL ✦</div><div class="hero-bus">🚌</div>
+<div class="hero-card"><div class="hero-badge">VOCÊ É NOSSO CONVIDADO!</div><p class="eyebrow">A chamada vai começar...</p>
+<h2>Festa da <span class="name-placeholder">[NOME DA CRIANÇA]</span></h2><div class="age-ribbon"><strong>[IDADE]</strong><span>anos</span></div>
+<p class="hero-copy">Você foi convocado(a) para uma aula muito especial de diversão!</p><div class="hero-school">📚 Escola Mundial • Turma da alegria</div></div><div class="hero-stars">★　✦　★</div></header>
+<section class="section-wrap"><div class="section-heading"><span class="section-kicker">A CONTAGEM REGRESSIVA COMEÇOU</span><h2>Falta pouco para o recreio!</h2><p>Prepare o uniforme da alegria. A festa está chegando!</p></div>
+<div class="chalkboard"><div class="chalk-title">⏰ TEMPO PARA A FESTA ⏰</div><div class="countdown" aria-live="polite">
+<div><strong id="days">00</strong><span>DIAS</span></div><b>:</b><div><strong id="hours">00</strong><span>HORAS</span></div><b>:</b><div><strong id="minutes">00</strong><span>MIN</span></div><b>:</b><div><strong id="seconds">00</strong><span>SEG</span></div></div><p id="countdownMessage">A turma está se preparando!</p></div></section>
+<section class="section-wrap"><div class="section-heading"><span class="section-kicker">HORA DA BRINCADEIRA</span><h2>Quem é você na Escola Mundial?</h2><p>Responda rapidinho e descubra seu jeitinho de festejar.</p></div>
+<div class="quiz-card"><div class="quiz-progress"><span id="quizProgress"></span></div><p class="quiz-number" id="quizNumber">PERGUNTA 1 DE 3</p><h3 id="quizQuestion"></h3><div class="quiz-options" id="quizOptions"></div><div class="quiz-result" id="quizResult" hidden></div><button id="quizRestart" class="text-button" hidden>↻ Brincar de novo</button></div></section>
+<section class="section-wrap"><div class="section-heading"><span class="section-kicker">NOSSO MURAL DE ESTRELAS</span><h2>Momentos especiais</h2><p>Um pouquinho de quem vai ser o(a) protagonista do dia!</p></div>
+<div class="gallery"><button class="gallery-arrow" id="galleryPrev" aria-label="Foto anterior">‹</button><figure class="polaroid"><img id="galleryImage" src="assets/foto-1.jpg" alt="Foto do aniversariante"><figcaption id="galleryCaption"></figcaption></figure><button class="gallery-arrow" id="galleryNext" aria-label="Próxima foto">›</button></div><p class="gallery-hint">Substitua as imagens de exemplo pelas fotos da criança na pasta assets/.</p></section>
+<section class="section-wrap"><div class="section-heading"><span class="section-kicker">ANOTE NA AGENDA</span><h2>Informações da missão</h2><p>Todos os detalhes para chegar prontinho(a) para a diversão.</p></div>
+<div class="details-grid"><article class="detail-card"><span class="detail-icon">📅</span><h3>Dia da festa</h3><p class="detail-value">[DATA]</p><p>Das [HORÁRIO INÍCIO] às [HORÁRIO TÉRMINO]</p><button class="btn btn-blue" id="calendarBtn">Adicionar à agenda</button></article>
+<article class="detail-card place-card"><span class="detail-icon">📍</span><h3>Onde será?</h3><p class="detail-value">[NOME DO LOCAL]</p><p>[ENDEREÇO COMPLETO]</p><div class="route-buttons"><a class="btn btn-red" id="mapsLink" href="#" target="_blank" rel="noopener">Google Maps ↗</a><a class="btn btn-dark" id="wazeLink" href="#" target="_blank" rel="noopener">Waze ↗</a></div></article>
+<article class="detail-card gift-card"><span class="detail-icon">🎁</span><h3>Bilhete para a família</h3><p><strong>Tamanhos:</strong> roupa [TAMANHO ROUPA] • calçado [TAMANHO CALÇADO]</p><p>Venha com roupa confortável para brincar bastante. Sua presença é o nosso maior presente!</p></article></div></section>
+<section class="section-wrap rsvp-section"><div class="rsvp-paper"><div class="section-heading"><span class="section-kicker">CHAMADA DA TURMA</span><h2>Podemos contar com você?</h2><p>Confirme sua presença para organizarmos tudo com carinho.</p></div>
+<form id="rsvpForm"><label for="guestName">Nome de quem está confirmando</label><input id="guestName" type="text" placeholder="Seu nome" required>
+<div class="guest-counts"><div><label for="adults">Quantidade de adultos</label><input id="adults" type="number" min="0" max="20" value="1" required></div><div><label for="children">Quantidade de crianças</label><input id="children" type="number" min="0" max="20" value="1" required></div></div>
+<label for="foodNotes">Restrições alimentares ou alergias <span>(opcional)</span></label><textarea id="foodNotes" rows="3" placeholder="Conte aqui, se houver..."></textarea>
+<button class="btn btn-yellow submit-btn" type="submit">Confirmar presença pelo WhatsApp ➜</button><p class="privacy-note">O WhatsApp será aberto com sua mensagem pronta para envio.</p><p id="formFeedback" class="form-feedback" role="status"></p></form></div></section>
+<footer class="footer"><div class="footer-star">★</div><p>Esperamos você para um dia cheio de alegria!</p><strong>Com carinho, [NOME DA FAMÍLIA]</strong><small>Uma festa nota 10 na Escola Mundial 💙❤️💛</small></footer>
+</div></main><script src="script.js"></script></body></html>
